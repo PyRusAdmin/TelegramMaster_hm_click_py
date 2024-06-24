@@ -26,6 +26,7 @@ while True:  # Бесконечный цикл для выполнения кл�
     current_position = pyautogui.position()  # Получаем текущие координаты курсора
     for _ in range(333):
         pyautogui.click(*current_position)  # Кликаем в текущей позиции курсора
+        loguru.logger.debug(f'Клик выполнен')
 
     # Генерируем случайную паузу
     iss = 1264
